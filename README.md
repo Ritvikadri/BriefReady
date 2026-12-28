@@ -2,7 +2,7 @@
 
 BriefReady is a scope-auditing tool with a Web UI and Gemini API that turns vague client requests into clear, editable project briefs without inventing assumptions.
 
-**Live demo:** [[https://briefreadyai-z1sc.onrender.com](https://briefready-8lkv.onrender.com/)]
+**Live demo:** [https://briefreadyai-z1sc.onrender.com](https://briefready-8lkv.onrender.com/)
 
 Paste a client's message or email and BriefReady separates what the client **actually said** from what is vague or missing. Every confirmed point is tied to the client's exact words. Anything the AI cannot prove from the text is removed and flagged as "To be confirmed" instead of guessed.
 
